@@ -43,7 +43,7 @@
   },
   "devDependencies": {
     "@trivago/prettier-plugin-sort-imports": "6.1.2",
-    "fastify": "5.12.9",
+    "fastify": "5.12.10",
     "prettier": "3.10.3",
     "typescript": "5.9.3"
   }
